@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "erasableSyntaxOnly": true,
+
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "preserveSymlinks": true,
+
+    "paths": {
+      "@/*": ["./src/*"],
+      "@core/*": ["./node_modules/@vivify/viewer-core/src/*"],
+      "@vivify/viewer-core": ["./node_modules/@vivify/viewer-core/src/index.ts"]
+    }
+  },
+  "include": ["src", "node_modules/@vivify/viewer-core/src"]
+}

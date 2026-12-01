@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Compiled message catalogues: generated from the .po files by `lingui compile`
+src/locales/*/messages.ts
+
+# ---------------------------------------------------------------------------
+# The parser's output.
+#
+# Regenerated rather than stored - see the README for the commands. What gets
+# deployed is the built `dist/`, not the repository. `legacy/` is the source
+# being read and is likewise not part of this app.
+public/source/
+public/viewer/
+public/graph/
+public/spec/
+public/forms/
+
+# Written by the chart run to record what it has already produced
+.chart-cache.json
+
+# The codebase being read
+legacy/

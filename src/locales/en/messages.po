@@ -1,0 +1,1620 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-09-09 09:34+0900\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: en\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:31
+msgid "Control"
+msgstr "Control"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:32
+msgid "Project"
+msgstr "Project"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:33
+msgid "Group"
+msgstr "Group"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/NotBuilt.tsx:12
+msgid "Page not found"
+msgstr "Page not found"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/NotBuilt.tsx:13
+msgid "This address matches none of the viewer's screens."
+msgstr "This address matches none of the viewer's screens."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/Root.tsx:22
+msgid "Loading catalogue"
+msgstr "Loading catalogue"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/Root.tsx:24
+msgid "Could not load the catalogue."
+msgstr "Could not load the catalogue."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:46
+msgid "File name"
+msgstr "File name"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:47
+msgid "Type"
+msgstr "Type"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:55
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:49
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:48
+msgid "Lines of code"
+msgstr "Lines of code"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:59
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:53
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:49
+msgid "File size"
+msgstr "File size"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:57
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:48
+#: ../vivify.viewer.core/src/routes/symbol/Badges.tsx:25
+msgid "Unreachable"
+msgstr "Unreachable"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/Badges.tsx:35
+msgid "Entry: {label}"
+msgstr "Entry: {label}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/EgoScene.tsx:185
+msgid "line {line}"
+msgstr "line {line}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/shared/LazyForceScene.tsx:10
+#: ../vivify.viewer.core/src/routes/symbol/LazyEgoScene.tsx:9
+msgid "Loading graph"
+msgstr "Loading graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:22
+msgid "Confidence (line style)"
+msgstr "Confidence (line style)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:39
+msgid "Kind (colour)"
+msgstr "Kind (colour)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:47
+msgid "Size = fan-in · hatched = unreachable · green ring = entry point · orange ring = cycle"
+msgstr "Size = fan-in · hatched = unreachable · green ring = entry point · orange ring = cycle"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:76
+msgid "Recursive"
+msgstr "Recursive"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:169
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:285
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:34
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:79
+msgid "Kind"
+msgstr "Kind"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:88
+msgid "Package"
+msgstr "Package"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:170
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:286
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:38
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:93
+msgid "File"
+msgstr "File"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:97
+msgid "Line range"
+msgstr "Line range"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:51
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:109
+msgid "Flowchart"
+msgstr "Flowchart"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:37
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:115
+msgid "Fan-in / fan-out"
+msgstr "Fan-in / fan-out"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:83
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:121
+msgid "Depth from entry"
+msgstr "Depth from entry"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:127
+msgid "Entry kind"
+msgstr "Entry kind"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:133
+msgid "Annotations"
+msgstr "Annotations"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:139
+msgid "Callers"
+msgstr "Callers"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:140
+msgid "Callees"
+msgstr "Callees"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:174
+msgid "This file is not in the catalogue."
+msgstr "This file is not in the catalogue."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:175
+msgid "The file id may be stale. Open the file again from the tree."
+msgstr "The file id may be stale. Open the file again from the tree."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:182
+msgid "Test sources are not analysed."
+msgstr "Test sources are not analysed."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:183
+msgid "The parser skips test directories by default, so this file has no flowcharts, calls, or functions. Run it with --tests to include them."
+msgstr "The parser skips test directories by default, so this file has no flowcharts, calls, or functions. Run it with --tests to include them."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:191
+msgid "No functions were analysed in this file."
+msgstr "No functions were analysed in this file."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:192
+msgid "The parser found nothing to chart here: the file may be empty, an interface, or in a language it does not handle."
+msgstr "The parser found nothing to chart here: the file may be empty, an interface, or in a language it does not handle."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:238
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:230
+msgid "Loading the call graph"
+msgstr "Loading the call graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:235
+msgid "Could not load the call graph."
+msgstr "Could not load the call graph."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:241
+msgid "This function is not in the analysis."
+msgstr "This function is not in the analysis."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:242
+msgid "The function id may be stale. Open the file again from the overview."
+msgstr "The function id may be stale. Open the file again from the overview."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:248
+msgid "Functions in {file}"
+msgstr "Functions in {file}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:256
+msgid "Whole file"
+msgstr "Whole file"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:263
+msgid "1 hop"
+msgstr "1 hop"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:266
+msgid "2 hops"
+msgstr "2 hops"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:271
+msgid "External libraries"
+msgstr "External libraries"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:274
+msgid "Imports"
+msgstr "Imports"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:288
+msgid "{nodes} nodes · {links} edges"
+msgstr "{nodes} nodes · {links} edges"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:289
+msgid "truncated at the limit"
+msgstr "truncated at the limit"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:300
+msgid "The {count} functions in this file and the functions they call or are called by. Click a node to centre on it."
+msgstr "The {count} functions in this file and the functions they call or are called by. Click a node to centre on it."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:29
+msgid "Loading screens"
+msgstr "Loading screens"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:32
+msgid "Could not load the screens."
+msgstr "Could not load the screens."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:40
+msgid "No screens found."
+msgstr "No screens found."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:41
+msgid "Shown once build-graph writes graph/widgets.json; it needs the TypeScript route definitions."
+msgstr "Shown once build-graph writes graph/widgets.json; it needs the TypeScript route definitions."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:167
+msgid "Screen transitions"
+msgstr "Screen transitions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:169
+msgid "{screens} screens / {transitions} transitions"
+msgstr "{screens} screens / {transitions} transitions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:186
+msgid "Screen transition map"
+msgstr "Screen transition map"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:247
+msgid "{name} — {count} widgets"
+msgstr "{name} — {count} widgets"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:258
+msgid "{count} more are declared in the navigation menu or the route table, not as transitions from a particular screen."
+msgstr "{count} more are declared in the navigation menu or the route table, not as transitions from a particular screen."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:263
+msgid "The {count} screens in the rightmost column have no statically traceable transitions: their target URLs are assembled at runtime and do not appear in the code."
+msgstr "The {count} screens in the rightmost column have no statically traceable transitions: their target URLs are assembled at runtime and do not appear in the code."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:293
+msgid "{count} widgets"
+msgstr "{count} widgets"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:299
+msgid "Show HTML elements too"
+msgstr "Show HTML elements too"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:20
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:60
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:304
+msgid "Overview"
+msgstr "Overview"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:129
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:370
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:307
+msgid "Source"
+msgstr "Source"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:332
+msgid "The widget hierarchy of this screen could not be read."
+msgstr "The widget hierarchy of this screen could not be read."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/tree/TreeLine.tsx:75
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:412
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:378
+msgid "Collapse"
+msgstr "Collapse"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/tree/TreeLine.tsx:75
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:378
+msgid "Expand"
+msgstr "Expand"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:388
+msgid "Rendered once per list item"
+msgstr "Rendered once per list item"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:389
+msgid "Rendered conditionally"
+msgstr "Rendered conditionally"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:411
+msgid "Inside {component}"
+msgstr "Inside {component}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:451
+msgid "Open {file}"
+msgstr "Open {file}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:478
+msgid "From this screen"
+msgstr "From this screen"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:480
+msgid "To this screen"
+msgstr "To this screen"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:276
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:304
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:504
+msgid "None"
+msgstr "None"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:546
+msgid "Dashed border = screen not in the menu"
+msgstr "Dashed border = screen not in the menu"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/LazyTableScene.tsx:9
+msgid "Loading the table map"
+msgstr "Loading the table map"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:72
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:40
+msgid "Loading schema"
+msgstr "Loading schema"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:74
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:42
+msgid "Could not load the schema."
+msgstr "Could not load the schema."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:79
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:49
+msgid "No tables found."
+msgstr "No tables found."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:80
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:50
+msgid "Shown once build-graph writes graph/schema.json."
+msgstr "Shown once build-graph writes graph/schema.json."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:29
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:90
+msgid "Table map"
+msgstr "Table map"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:92
+msgid "{tables} tables · {links} relationships"
+msgstr "{tables} tables · {links} relationships"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:104
+msgid "Find a table"
+msgstr "Find a table"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:108
+msgid "Weak matches"
+msgstr "Weak matches"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:111
+msgid "Unjoined tables"
+msgstr "Unjoined tables"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:138
+msgid "The schema as a whole"
+msgstr "The schema as a whole"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:140
+msgid "Click a table to centre on it and dim everything it does not join to. Relationships are inferred from key columns - this schema declares no foreign keys."
+msgstr "Click a table to centre on it and dim everything it does not join to. Relationships are inferred from key columns - this schema declares no foreign keys."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:159
+msgid "Most joined"
+msgstr "Most joined"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:188
+msgid "Relationship (colour)"
+msgstr "Relationship (colour)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:198
+msgid "Evidence (line style)"
+msgstr "Evidence (line style)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:217
+msgid "An arrow points at the table whose key is held"
+msgstr "An arrow points at the table whose key is held"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:242
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:192
+msgid "Columns"
+msgstr "Columns"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:244
+msgid "Primary key"
+msgstr "Primary key"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:246
+msgid "Code references"
+msgstr "Code references"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:250
+msgid "Open in the table browser"
+msgstr "Open in the table browser"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:254
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:265
+msgid "Keys this table holds"
+msgstr "Keys this table holds"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:255
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:272
+msgid "Tables holding this key"
+msgstr "Tables holding this key"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:93
+msgid "Tables"
+msgstr "Tables"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:101
+msgid "Filter by table name or description"
+msgstr "Filter by table name or description"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:36
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:125
+msgid "{count} columns"
+msgstr "{count} columns"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:38
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:126
+msgid "{count} references"
+msgstr "{count} references"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:140
+msgid "Tables referenced in code but absent from the DDL:"
+msgstr "Tables referenced in code but absent from the DDL:"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:194
+msgid "Primary key: {columns}"
+msgstr "Primary key: {columns}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:202
+msgid "Column"
+msgstr "Column"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:203
+msgid "Data type"
+msgstr "Data type"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:205
+msgid "Description"
+msgstr "Description"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:231
+msgid "A view has no column definitions."
+msgstr "A view has no column definitions."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:231
+msgid "The columns could not be read."
+msgstr "The columns could not be read."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:266
+msgid "Contains every primary-key column of another table"
+msgstr "Contains every primary-key column of another table"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:273
+msgid "Tables containing every column of this primary key"
+msgstr "Tables containing every column of this primary key"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:324
+msgid "Low confidence: only a single column matches"
+msgstr "Low confidence: only a single column matches"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:325
+msgid "weak"
+msgstr "weak"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:331
+msgid "{count} more"
+msgstr "{count} more"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:349
+msgid "Code referencing this table"
+msgstr "Code referencing this table"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:163
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:38
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:350
+msgid "{count} rows"
+msgstr "{count} rows"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:354
+msgid "Not referenced from any mapper SQL. Reads that go through the framework cannot be traced."
+msgstr "Not referenced from any mapper SQL. Reads that go through the framework cannot be traced."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:412
+msgid "Show all"
+msgstr "Show all"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:25
+msgid "Directories"
+msgstr "Directories"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:135
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:26
+msgid "Files"
+msgstr "Files"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:27
+msgid "Flowcharts"
+msgstr "Flowcharts"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:27
+msgid "One per function"
+msgstr "One per function"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:30
+msgid "Declared functions"
+msgstr "Declared functions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:33
+msgid "Reachable {pct}%"
+msgstr "Reachable {pct}%"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:21
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:66
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:25
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:36
+msgid "Call graph"
+msgstr "Call graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:36
+msgid "Waiting for build-graph output"
+msgstr "Waiting for build-graph output"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:55
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:42
+msgid "Entry points"
+msgstr "Entry points"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:55
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:45
+msgid "Where frameworks call in"
+msgstr "Where frameworks call in"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:51
+msgid "Findings to review"
+msgstr "Findings to review"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:53
+msgid "Cycles"
+msgstr "Cycles"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:53
+msgid "{count} recursive"
+msgstr "{count} recursive"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:54
+msgid "Cross-file calls"
+msgstr "Cross-file calls"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:54
+msgid "Number of file pairs"
+msgstr "Number of file pairs"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:58
+msgid "Open a file from the tree or with ⌘K to see its overview, source code, flowcharts, calls and function graph."
+msgstr "Open a file from the tree or with ⌘K to see its overview, source code, flowcharts, calls and function graph."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/LeftPanel.tsx:27
+#: ../vivify.viewer.core/src/routes/panel/LeftPanel.tsx:31
+msgid "Sign out"
+msgstr "Sign out"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:23
+msgid "Home"
+msgstr "Home"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:24
+msgid "File graph"
+msgstr "File graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:26
+msgid "Size graph"
+msgstr "Size graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:27
+msgid "Screens"
+msgstr "Screens"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:28
+msgid "Schema"
+msgstr "Schema"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:339
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:30
+msgid "Analysis"
+msgstr "Analysis"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:105
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:106
+msgid "Filter by file name"
+msgstr "Filter by file name"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:113
+msgid "Clear filter"
+msgstr "Clear filter"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:138
+msgid "Projects"
+msgstr "Projects"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:146
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:169
+msgid "No file name matches."
+msgstr "No file name matches."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/SelectedFile.tsx:28
+msgid "Parent folder"
+msgstr "Parent folder"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:37
+#: ../vivify.viewer.core/src/routes/panel/tree/SelectedFile.tsx:38
+msgid "Information"
+msgstr "Information"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:11
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:117
+#: ../vivify.viewer.core/src/routes/panel/tree/SelectedFile.tsx:60
+msgid "Functions"
+msgstr "Functions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/size/SizeGraph.tsx:94
+msgid "Lines"
+msgstr "Lines"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/size/SizeGraph.tsx:97
+msgid "Bytes"
+msgstr "Bytes"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:37
+msgid "Open directory"
+msgstr "Open directory"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:51
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:45
+msgid "File type"
+msgstr "File type"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:73
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:22
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:63
+msgid "Source code"
+msgstr "Source code"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:28
+#: ../vivify.viewer.core/src/routes/graph/shared/LinkInfoDialog.tsx:29
+msgid "Call"
+msgstr "Call"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:23
+#: ../vivify.viewer.core/src/routes/graph/shared/MapKey.tsx:22
+msgid "Other"
+msgstr "Other"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:153
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:272
+#: ../vivify.viewer.core/src/routes/graph/shared/slices.ts:22
+msgid "All"
+msgstr "All"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/call/CallGraph.tsx:18
+msgid "Call graph data has not been generated yet."
+msgstr "Call graph data has not been generated yet."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/call/CallGraph.tsx:19
+msgid "Run the parser's build-graph and place its output under public/graph and public/spec."
+msgstr "Run the parser's build-graph and place its output under public/graph and public/spec."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/call/CallGraph.tsx:79
+msgid "{name} and {count} more"
+msgstr "{name} and {count} more"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:60
+msgid "This file has no form."
+msgstr "This file has no form."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:61
+msgid "Only a .frm or .ctl declares one, and build-forms must have been run over the source."
+msgstr "Only a .frm or .ctl declares one, and build-forms must have been run over the source."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:81
+msgid "controls"
+msgstr "controls"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:82
+msgid "menu items"
+msgstr "menu items"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:89
+msgid "Schematic"
+msgstr "Schematic"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:92
+msgid "Rendered"
+msgstr "Rendered"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:132
+msgid "Select a control to see its properties and the code behind it."
+msgstr "Select a control to see its properties and the code behind it."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:140
+msgid "custom control"
+msgstr "custom control"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:141
+msgid "hidden"
+msgstr "hidden"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:142
+msgid "disabled"
+msgstr "disabled"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:147
+msgid "Code behind it"
+msgstr "Code behind it"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:160
+msgid "No event handler in this file."
+msgstr "No event handler in this file."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:164
+msgid "Position"
+msgstr "Position"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:13
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:119
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:171
+msgid "Properties"
+msgstr "Properties"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:23
+msgid "Tables created here, and the code that touches them"
+msgstr "Tables created here, and the code that touches them"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:25
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:71
+msgid "{count} tables"
+msgstr "{count} tables"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:43
+msgid "No mapper SQL names this table."
+msgstr "No mapper SQL names this table."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:69
+msgid "Tables this file reads or writes"
+msgstr "Tables this file reads or writes"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:84
+msgid "not created by the DDL"
+msgstr "not created by the DDL"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:42
+msgid "Flowchart not found"
+msgstr "Flowchart not found"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:43
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:68
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:108
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:27
+msgid "This id is not in the catalogue. Open the file again from the tree."
+msgstr "This id is not in the catalogue. Open the file again from the tree."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:61
+msgid "Click a shape to open its line in the source"
+msgstr "Click a shape to open its line in the source"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:66
+msgid "Print the chart on one sheet sized to fit it"
+msgstr "Print the chart on one sheet sized to fit it"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:70
+msgid "Print"
+msgstr "Print"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:77
+msgid "Open in new tab"
+msgstr "Open in new tab"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:83
+msgid "Loading flowchart"
+msgstr "Loading flowchart"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:85
+msgid "Could not load the flowchart."
+msgstr "Could not load the flowchart."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:67
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:107
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:26
+msgid "File not found"
+msgstr "File not found"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:80
+msgid "Loading source code"
+msgstr "Loading source code"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:83
+msgid "Could not load the source code."
+msgstr "Could not load the source code."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:42
+msgid "Caller (this file)"
+msgstr "Caller (this file)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:42
+msgid "Caller"
+msgstr "Caller"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:43
+msgid "Callee"
+msgstr "Callee"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:43
+msgid "Callee (this file)"
+msgstr "Callee (this file)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:44
+msgid "Callee file"
+msgstr "Callee file"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:44
+msgid "Caller file"
+msgstr "Caller file"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:45
+msgid "Confidence"
+msgstr "Confidence"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:171
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:288
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:46
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:38
+msgid "Line"
+msgstr "Line"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:85
+msgid "External libraries: {count} calls —"
+msgstr "External libraries: {count} calls —"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:118
+msgid "Open function graph"
+msgstr "Open function graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:126
+msgid "Loading calls"
+msgstr "Loading calls"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:132
+msgid "No analysis exists for this file."
+msgstr "No analysis exists for this file."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:133
+msgid "It is not a source file, or its language is not analysed."
+msgstr "It is not a source file, or its language is not analysed."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:140
+msgid "This file has no calls to or from other modules."
+msgstr "This file has no calls to or from other modules."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:145
+msgid "Calls to other modules"
+msgstr "Calls to other modules"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:147
+msgid "Calls from other modules"
+msgstr "Calls from other modules"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:64
+msgid "Loading functions"
+msgstr "Loading functions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:23
+msgid "Function graph"
+msgstr "Function graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:30
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:30
+msgid "Form"
+msgstr "Form"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:36
+msgid "Module chart"
+msgstr "Module chart"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:10
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:116
+msgid "Global functions"
+msgstr "Global functions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:12
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:118
+msgid "Subroutines"
+msgstr "Subroutines"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:29
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:54
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionLine.tsx:8
+msgid "Module"
+msgstr "Module"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:20
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:33
+msgid "Visibility"
+msgstr "Visibility"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:21
+msgid "Function name"
+msgstr "Function name"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:22
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:36
+msgid "Parameters"
+msgstr "Parameters"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:23
+msgid "Context"
+msgstr "Context"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:168
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:284
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:35
+msgid "Name"
+msgstr "Name"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:59
+msgid "Graph"
+msgstr "Graph"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:107
+msgid "{count} functions cannot be reached from any entry point. A missed entry point makes everything under it look unreachable, so also check the entry points under <0>Analysis</0>."
+msgstr "{count} functions cannot be reached from any entry point. A missed entry point makes everything under it look unreachable, so also check the entry points under <0>Analysis</0>."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:28
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:40
+msgid "Class"
+msgstr "Class"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:42
+msgid "Component"
+msgstr "Component"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:47
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:44
+msgid "Function"
+msgstr "Function"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:107
+msgid "{shortcut} search"
+msgstr "{shortcut} search"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:111
+msgid "Loading functions and classes…"
+msgstr "Loading functions and classes…"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:112
+msgid "No matching file, function, class or component"
+msgstr "No matching file, function, class or component"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:53
+msgid "Declarations"
+msgstr "Declarations"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:53
+msgid "Functions, methods, constructors and the like"
+msgstr "Functions, methods, constructors and the like"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:54
+msgid "Reachable"
+msgstr "Reachable"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:54
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:95
+msgid "{count} declarations"
+msgstr "{count} declarations"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:59
+msgid "{count} generated accessors counted separately"
+msgstr "{count} generated accessors counted separately"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:65
+msgid "Entry point kinds"
+msgstr "Entry point kinds"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:67
+msgid "Unreachable code is also the shadow of entry points that were not found. Check this breakdown first."
+msgstr "Unreachable code is also the shadow of entry points that were not found. Check this breakdown first."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:85
+msgid "Fewest calls needed to reach a declaration. Maximum {max}."
+msgstr "Fewest calls needed to reach a declaration. Maximum {max}."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:106
+msgid "Unreachable by language"
+msgstr "Unreachable by language"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:115
+msgid "{cycles} cycles · {recursive} recursive"
+msgstr "{cycles} cycles · {recursive} recursive"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:141
+msgid "Declarations no entry point reaches. Everything under a missed entry point looks unreachable, so read this as findings to review, not as deletion candidates. Modules and generated accessors are already excluded."
+msgstr "Declarations no entry point reaches. Everything under a missed entry point looks unreachable, so read this as findings to review, not as deletion candidates. Modules and generated accessors are already excluded."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:147
+msgid "Filter by name or path"
+msgstr "Filter by name or path"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:204
+msgid "There are no mutual-recursion cycles."
+msgstr "There are no mutual-recursion cycles."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:204
+msgid "{count} functions recurse directly."
+msgstr "{count} functions recurse directly."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:209
+msgid "Groups of functions that call one another; the graph draws them with a shared ring colour. The {count} directly recursive functions are not included."
+msgstr "Groups of functions that call one another; the graph draws them with a shared ring colour. The {count} directly recursive functions are not included."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:213
+msgid "Cycle {n} · {count} functions"
+msgstr "Cycle {n} · {count} functions"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:243
+msgid "Could not load the symbols."
+msgstr "Could not load the symbols."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:267
+msgid "Where frameworks call into the code; reachability is computed from here. The larger the fan-out, the more an entry point pulls in."
+msgstr "Where frameworks call into the code; reachability is computed from here. The larger the fan-out, the more an entry point pulls in."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:287
+msgid "Fan-out"
+msgstr "Fan-out"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:343
+msgid "Summary"
+msgstr "Summary"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:346
+msgid "Unreachable {count}"
+msgstr "Unreachable {count}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:349
+msgid "Cycles {count}"
+msgstr "Cycles {count}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:352
+msgid "Entry points {count}"
+msgstr "Entry points {count}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:20
+msgid "Exact"
+msgstr "Exact"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:20
+msgid "Resolved by the type checker"
+msgstr "Resolved by the type checker"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:21
+msgid "Inferred"
+msgstr "Inferred"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:21
+msgid "Resolved from the declared type; dynamic dispatch is not followed"
+msgstr "Resolved from the declared type; dynamic dispatch is not followed"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:22
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:56
+msgid "External"
+msgstr "External"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:22
+msgid "Outside the source tree"
+msgstr "Outside the source tree"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:23
+msgid "Polymorphic"
+msgstr "Polymorphic"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:23
+msgid "Dispatch through an interface: the call really does reach every implementation"
+msgstr "Dispatch through an interface: the call really does reach every implementation"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:24
+msgid "Unresolved"
+msgstr "Unresolved"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:24
+msgid "Call found, but the target could not be identified"
+msgstr "Call found, but the target could not be identified"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:29
+msgid "New"
+msgstr "New"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:30
+msgid "Render"
+msgstr "Render"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:31
+msgid "Callback"
+msgstr "Callback"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:32
+msgid "Import"
+msgstr "Import"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:48
+msgid "Method"
+msgstr "Method"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:49
+msgid "Constructor"
+msgstr "Constructor"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:50
+msgid "Getter"
+msgstr "Getter"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:51
+msgid "Setter"
+msgstr "Setter"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:52
+msgid "Arrow function"
+msgstr "Arrow function"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:53
+msgid "Initializer"
+msgstr "Initializer"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:55
+msgid "Signature"
+msgstr "Signature"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:60
+msgid "HTTP handler"
+msgstr "HTTP handler"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:61
+msgid "DI container"
+msgstr "DI container"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:62
+msgid "Lifecycle"
+msgstr "Lifecycle"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:63
+msgid "Scheduled / event"
+msgstr "Scheduled / event"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:64
+msgid "main"
+msgstr "main"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:65
+msgid "App module"
+msgstr "App module"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:84
+msgid "Own component"
+msgstr "Own component"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:84
+msgid "Defined in this codebase; can be expanded"
+msgstr "Defined in this codebase; can be expanded"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:85
+msgid "Library"
+msgstr "Library"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:85
+msgid "From node_modules"
+msgstr "From node_modules"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:86
+msgid "HTML element"
+msgstr "HTML element"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:86
+msgid "Markup such as div or table"
+msgstr "Markup such as div or table"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:87
+msgid "Fragment"
+msgstr "Fragment"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:87
+msgid "<>...</>"
+msgstr "<>...</>"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:96
+msgid "Popup"
+msgstr "Popup"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:97
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:98
+msgid "Screen transition"
+msgstr "Screen transition"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:99
+msgid "Link"
+msgstr "Link"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:20
+msgid "Transaction (t_)"
+msgstr "Transaction (t_)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:21
+msgid "Master (m_)"
+msgstr "Master (m_)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:22
+msgid "View (v_)"
+msgstr "View (v_)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:35
+msgid "Extends the key"
+msgstr "Extends the key"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:37
+msgid "The source's primary key begins with the target's whole primary key - a detail table under its parent"
+msgstr "The source's primary key begins with the target's whole primary key - a detail table under its parent"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:40
+msgid "References"
+msgstr "References"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:42
+msgid "The source carries every column of the target's primary key without it being part of its own"
+msgstr "The source carries every column of the target's primary key without it being part of its own"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:48
+msgid "Strong"
+msgstr "Strong"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:50
+msgid "A key of two or more columns matched"
+msgstr "A key of two or more columns matched"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:53
+msgid "Weak"
+msgstr "Weak"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:55
+msgid "Only a single column matched, so the match may be a coincidence of naming"
+msgstr "Only a single column matched, so the match may be a coincidence of naming"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/data/remote.ts:26
+#: ../vivify.viewer.core/src/data/source.ts:43
+#: ../vivify.viewer.core/src/data/source.ts:71
+msgid "Could not fetch {url} ({status})"
+msgstr "Could not fetch {url} ({status})"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/Status.tsx:10
+#: ../vivify.viewer.core/src/components/Status.tsx:45
+msgid "Loading"
+msgstr "Loading"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/ZoomControls.tsx:17
+msgid "Zoom in"
+msgstr "Zoom in"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/ZoomControls.tsx:20
+msgid "Zoom out"
+msgstr "Zoom out"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/ZoomControls.tsx:23
+msgid "Reset zoom"
+msgstr "Reset zoom"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:44
+msgid "Enter the password to open the viewer."
+msgstr "Enter the password to open the viewer."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:49
+msgid "Password"
+msgstr "Password"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:65
+msgid "Wrong password."
+msgstr "Wrong password."
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:71
+msgid "Sign in"
+msgstr "Sign in"

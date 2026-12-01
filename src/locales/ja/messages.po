@@ -1,0 +1,1608 @@
+msgid ""
+msgstr ""
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:31
+msgid "Control"
+msgstr "コントロール"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:32
+msgid "Project"
+msgstr "プロジェクト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:33
+msgid "Group"
+msgstr "グループ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/NotBuilt.tsx:12
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/NotBuilt.tsx:13
+msgid "This address matches none of the viewer's screens."
+msgstr "このアドレスに一致する画面はありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/Root.tsx:22
+msgid "Loading catalogue"
+msgstr "カタログを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/Root.tsx:24
+msgid "Could not load the catalogue."
+msgstr "カタログを読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:46
+msgid "File name"
+msgstr "ファイル名"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:47
+msgid "Type"
+msgstr "種類"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:55
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:49
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:48
+msgid "Lines of code"
+msgstr "コード行数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:59
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:53
+#: ../vivify.viewer.core/src/routes/tree/SourceTree.tsx:49
+msgid "File size"
+msgstr "ファイルサイズ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:57
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:48
+#: ../vivify.viewer.core/src/routes/symbol/Badges.tsx:25
+msgid "Unreachable"
+msgstr "到達不能"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/Badges.tsx:35
+msgid "Entry: {label}"
+msgstr "エントリ: {label}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/EgoScene.tsx:185
+msgid "line {line}"
+msgstr "{line} 行目"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/shared/LazyForceScene.tsx:10
+#: ../vivify.viewer.core/src/routes/symbol/LazyEgoScene.tsx:9
+msgid "Loading graph"
+msgstr "グラフを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:22
+msgid "Confidence (line style)"
+msgstr "確度 (線種)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:39
+msgid "Kind (colour)"
+msgstr "種別 (色)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:47
+msgid "Size = fan-in · hatched = unreachable · green ring = entry point · orange ring = cycle"
+msgstr "サイズ = ファンイン · 斜線 = 到達不能 · 緑の輪 = エントリポイント · 橙の輪 = 循環"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:76
+msgid "Recursive"
+msgstr "再帰"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:169
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:285
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:34
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:79
+msgid "Kind"
+msgstr "種別"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:88
+msgid "Package"
+msgstr "パッケージ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:170
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:286
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:38
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:93
+msgid "File"
+msgstr "ファイル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:97
+msgid "Line range"
+msgstr "行範囲"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:51
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:109
+msgid "Flowchart"
+msgstr "フローチャート"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:37
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:115
+msgid "Fan-in / fan-out"
+msgstr "ファンイン / ファンアウト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:83
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:121
+msgid "Depth from entry"
+msgstr "エントリからの深さ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:127
+msgid "Entry kind"
+msgstr "エントリ種別"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:133
+msgid "Annotations"
+msgstr "注釈"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:139
+msgid "Callers"
+msgstr "呼び出し元"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:140
+msgid "Callees"
+msgstr "呼び出し先"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:174
+msgid "This file is not in the catalogue."
+msgstr "このファイルはカタログにありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:175
+msgid "The file id may be stale. Open the file again from the tree."
+msgstr "ファイル ID が古い可能性があります。ツリーからファイルを開き直してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:182
+msgid "Test sources are not analysed."
+msgstr "テストのソースは解析対象外です。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:183
+msgid "The parser skips test directories by default, so this file has no flowcharts, calls, or functions. Run it with --tests to include them."
+msgstr "パーサーは既定でテストディレクトリを除外するため、このファイルにはフローチャート・呼び出し・関数がありません。含めるには --tests を付けて実行してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:191
+msgid "No functions were analysed in this file."
+msgstr "このファイルでは関数が解析されませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:192
+msgid "The parser found nothing to chart here: the file may be empty, an interface, or in a language it does not handle."
+msgstr "チャートにできるものが見つかりませんでした。ファイルが空か、インターフェイスか、対応していない言語の可能性があります。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:238
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:230
+msgid "Loading the call graph"
+msgstr "コールグラフを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:235
+msgid "Could not load the call graph."
+msgstr "コールグラフを読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:241
+msgid "This function is not in the analysis."
+msgstr "この関数は解析結果にありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:242
+msgid "The function id may be stale. Open the file again from the overview."
+msgstr "関数 ID が古い可能性があります。概要からファイルを開き直してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:248
+msgid "Functions in {file}"
+msgstr "{file} の関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:256
+msgid "Whole file"
+msgstr "ファイル全体"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:263
+msgid "1 hop"
+msgstr "1 ホップ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:266
+msgid "2 hops"
+msgstr "2 ホップ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:271
+msgid "External libraries"
+msgstr "外部ライブラリ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:274
+msgid "Imports"
+msgstr "インポート"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:288
+msgid "{nodes} nodes · {links} edges"
+msgstr "{nodes} ノード · {links} エッジ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:289
+msgid "truncated at the limit"
+msgstr "上限で切り詰め"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/symbol/SymbolGraph.tsx:300
+msgid "The {count} functions in this file and the functions they call or are called by. Click a node to centre on it."
+msgstr "このファイルの {count} 個の関数と、その呼び出し先・呼び出し元です。ノードをクリックすると中心に表示します。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:29
+msgid "Loading screens"
+msgstr "画面を読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:32
+msgid "Could not load the screens."
+msgstr "画面を読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:40
+msgid "No screens found."
+msgstr "画面が見つかりません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:41
+msgid "Shown once build-graph writes graph/widgets.json; it needs the TypeScript route definitions."
+msgstr "build-graph が graph/widgets.json を出力すると表示されます。TypeScript のルート定義が必要です。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:167
+msgid "Screen transitions"
+msgstr "画面遷移"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:169
+msgid "{screens} screens / {transitions} transitions"
+msgstr "{screens} 画面 / {transitions} 遷移"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:186
+msgid "Screen transition map"
+msgstr "画面遷移マップ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:247
+msgid "{name} — {count} widgets"
+msgstr "{name} — {count} ウィジェット"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:258
+msgid "{count} more are declared in the navigation menu or the route table, not as transitions from a particular screen."
+msgstr "他の {count} 件は、特定の画面からの遷移ではなく、ナビゲーションメニューまたはルートテーブルで宣言されています。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:263
+msgid "The {count} screens in the rightmost column have no statically traceable transitions: their target URLs are assembled at runtime and do not appear in the code."
+msgstr "右端の列にある {count} 画面は、静的に追跡できる遷移を持ちません。遷移先の URL は実行時に組み立てられ、コードには現れません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:293
+msgid "{count} widgets"
+msgstr "{count} ウィジェット"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:299
+msgid "Show HTML elements too"
+msgstr "HTML 要素も表示"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:20
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:60
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:304
+msgid "Overview"
+msgstr "概要"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:129
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:370
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:307
+msgid "Source"
+msgstr "ソース"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:332
+msgid "The widget hierarchy of this screen could not be read."
+msgstr "この画面のウィジェット階層を読み取れませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/tree/TreeLine.tsx:75
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:412
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:378
+msgid "Collapse"
+msgstr "折りたたむ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/tree/TreeLine.tsx:75
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:378
+msgid "Expand"
+msgstr "展開"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:388
+msgid "Rendered once per list item"
+msgstr "リスト項目ごとに描画"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:389
+msgid "Rendered conditionally"
+msgstr "条件付きで描画"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:411
+msgid "Inside {component}"
+msgstr "{component} の内部"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:451
+msgid "Open {file}"
+msgstr "{file} を開く"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:478
+msgid "From this screen"
+msgstr "この画面から"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:480
+msgid "To this screen"
+msgstr "この画面へ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:276
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:304
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:504
+msgid "None"
+msgstr "なし"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/screens/ScreenMap.tsx:546
+msgid "Dashed border = screen not in the menu"
+msgstr "破線の枠 = メニューにない画面"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/LazyTableScene.tsx:9
+msgid "Loading the table map"
+msgstr "テーブルマップを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:72
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:40
+msgid "Loading schema"
+msgstr "スキーマを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:74
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:42
+msgid "Could not load the schema."
+msgstr "スキーマを読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:79
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:49
+msgid "No tables found."
+msgstr "テーブルが見つかりません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:80
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:50
+msgid "Shown once build-graph writes graph/schema.json."
+msgstr "build-graph が graph/schema.json を出力すると表示されます。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:29
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:90
+msgid "Table map"
+msgstr "テーブルマップ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:92
+msgid "{tables} tables · {links} relationships"
+msgstr "{tables} テーブル · {links} リレーション"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:104
+msgid "Find a table"
+msgstr "テーブルを検索"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:108
+msgid "Weak matches"
+msgstr "弱い一致"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:111
+msgid "Unjoined tables"
+msgstr "結合のないテーブル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:138
+msgid "The schema as a whole"
+msgstr "スキーマ全体"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:140
+msgid "Click a table to centre on it and dim everything it does not join to. Relationships are inferred from key columns - this schema declares no foreign keys."
+msgstr "テーブルをクリックすると中心に表示し、結合しないものを暗くします。リレーションはキー列から推定したものです。このスキーマには外部キーの宣言がありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:159
+msgid "Most joined"
+msgstr "結合が多い順"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:188
+msgid "Relationship (colour)"
+msgstr "リレーション (色)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:198
+msgid "Evidence (line style)"
+msgstr "根拠 (線種)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:217
+msgid "An arrow points at the table whose key is held"
+msgstr "矢印は、キーを保持されている側のテーブルを指します"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:242
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:192
+msgid "Columns"
+msgstr "列"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:244
+msgid "Primary key"
+msgstr "主キー"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:246
+msgid "Code references"
+msgstr "コードからの参照"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:250
+msgid "Open in the table browser"
+msgstr "テーブルブラウザーで開く"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:254
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:265
+msgid "Keys this table holds"
+msgstr "このテーブルが保持するキー"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaGraph.tsx:255
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:272
+msgid "Tables holding this key"
+msgstr "このキーを保持するテーブル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:93
+msgid "Tables"
+msgstr "テーブル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:101
+msgid "Filter by table name or description"
+msgstr "テーブル名または説明で絞り込む"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:36
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:125
+msgid "{count} columns"
+msgstr "{count} 列"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:38
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:126
+msgid "{count} references"
+msgstr "{count} 件の参照"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:140
+msgid "Tables referenced in code but absent from the DDL:"
+msgstr "コードから参照されているが DDL にないテーブル:"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:194
+msgid "Primary key: {columns}"
+msgstr "主キー: {columns}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:202
+msgid "Column"
+msgstr "列"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:203
+msgid "Data type"
+msgstr "データ型"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:205
+msgid "Description"
+msgstr "説明"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:231
+msgid "A view has no column definitions."
+msgstr "ビューには列定義がありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:231
+msgid "The columns could not be read."
+msgstr "列を読み取れませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:266
+msgid "Contains every primary-key column of another table"
+msgstr "他のテーブルの主キー列をすべて含む"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:273
+msgid "Tables containing every column of this primary key"
+msgstr "この主キーの全列を含むテーブル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:324
+msgid "Low confidence: only a single column matches"
+msgstr "確度が低い: 一致するのは 1 列のみ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:325
+msgid "weak"
+msgstr "弱"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:331
+msgid "{count} more"
+msgstr "他 {count} 件"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:349
+msgid "Code referencing this table"
+msgstr "このテーブルを参照するコード"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:163
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:38
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:350
+msgid "{count} rows"
+msgstr "{count} 行"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:354
+msgid "Not referenced from any mapper SQL. Reads that go through the framework cannot be traced."
+msgstr "マッパーの SQL からは参照されていません。フレームワーク経由の読み取りは追跡できません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/schema/SchemaMap.tsx:412
+msgid "Show all"
+msgstr "すべて表示"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:25
+msgid "Directories"
+msgstr "ディレクトリ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:135
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:26
+msgid "Files"
+msgstr "ファイル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:27
+msgid "Flowcharts"
+msgstr "フローチャート"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:27
+msgid "One per function"
+msgstr "関数ごとに 1 つ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:30
+msgid "Declared functions"
+msgstr "宣言された関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:33
+msgid "Reachable {pct}%"
+msgstr "到達可能 {pct}%"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:21
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:66
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:25
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:36
+msgid "Call graph"
+msgstr "コールグラフ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:36
+msgid "Waiting for build-graph output"
+msgstr "build-graph の出力を待機中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:55
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:42
+msgid "Entry points"
+msgstr "エントリポイント"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:55
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:45
+msgid "Where frameworks call in"
+msgstr "フレームワークが呼び込む箇所"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:51
+msgid "Findings to review"
+msgstr "確認すべき検出結果"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:53
+msgid "Cycles"
+msgstr "循環"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:53
+msgid "{count} recursive"
+msgstr "再帰 {count} 件"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:54
+msgid "Cross-file calls"
+msgstr "ファイル間の呼び出し"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:54
+msgid "Number of file pairs"
+msgstr "ファイル組の数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/scenes/Dashboard.tsx:58
+msgid "Open a file from the tree or with ⌘K to see its overview, source code, flowcharts, calls and function graph."
+msgstr "ツリーから、または ⌘K でファイルを開くと、概要・ソースコード・フローチャート・呼び出し・関数グラフを表示します。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/LeftPanel.tsx:27
+#: ../vivify.viewer.core/src/routes/panel/LeftPanel.tsx:31
+msgid "Sign out"
+msgstr "サインアウト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:23
+msgid "Home"
+msgstr "ホーム"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:24
+msgid "File graph"
+msgstr "ファイルグラフ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:26
+msgid "Size graph"
+msgstr "サイズグラフ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:27
+msgid "Screens"
+msgstr "画面"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:28
+msgid "Schema"
+msgstr "スキーマ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:339
+#: ../vivify.viewer.core/src/routes/panel/MenuDef.tsx:30
+msgid "Analysis"
+msgstr "分析"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:105
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:106
+msgid "Filter by file name"
+msgstr "ファイル名で絞り込む"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:113
+msgid "Clear filter"
+msgstr "絞り込みを解除"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:138
+msgid "Projects"
+msgstr "プロジェクト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:146
+#: ../vivify.viewer.core/src/routes/panel/tree/LeftTree.tsx:169
+msgid "No file name matches."
+msgstr "一致するファイル名がありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/panel/tree/SelectedFile.tsx:28
+msgid "Parent folder"
+msgstr "親フォルダー"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:37
+#: ../vivify.viewer.core/src/routes/panel/tree/SelectedFile.tsx:38
+msgid "Information"
+msgstr "情報"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:11
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:117
+#: ../vivify.viewer.core/src/routes/panel/tree/SelectedFile.tsx:60
+msgid "Functions"
+msgstr "関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/size/SizeGraph.tsx:94
+msgid "Lines"
+msgstr "行"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/size/SizeGraph.tsx:97
+msgid "Bytes"
+msgstr "バイト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:37
+msgid "Open directory"
+msgstr "ディレクトリを開く"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:51
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:45
+msgid "File type"
+msgstr "ファイル種別"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:73
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:22
+#: ../vivify.viewer.core/src/routes/graph/shared/FileInfoDialog.tsx:63
+msgid "Source code"
+msgstr "ソースコード"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:28
+#: ../vivify.viewer.core/src/routes/graph/shared/LinkInfoDialog.tsx:29
+msgid "Call"
+msgstr "呼び出し"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:23
+#: ../vivify.viewer.core/src/routes/graph/shared/MapKey.tsx:22
+msgid "Other"
+msgstr "その他"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:153
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:272
+#: ../vivify.viewer.core/src/routes/graph/shared/slices.ts:22
+msgid "All"
+msgstr "すべて"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/call/CallGraph.tsx:18
+msgid "Call graph data has not been generated yet."
+msgstr "コールグラフのデータはまだ生成されていません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/call/CallGraph.tsx:19
+msgid "Run the parser's build-graph and place its output under public/graph and public/spec."
+msgstr "パーサーの build-graph を実行し、その出力を public/graph と public/spec に配置してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/graph/call/CallGraph.tsx:79
+msgid "{name} and {count} more"
+msgstr "{name} ほか {count} 件"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:60
+msgid "This file has no form."
+msgstr "このファイルにはフォームがありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:61
+msgid "Only a .frm or .ctl declares one, and build-forms must have been run over the source."
+msgstr "フォームを宣言するのは .frm と .ctl だけです。また、ソースに対して build-forms を実行しておく必要があります。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:81
+msgid "controls"
+msgstr "コントロール"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:82
+msgid "menu items"
+msgstr "メニュー項目"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:89
+msgid "Schematic"
+msgstr "概略図"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:92
+msgid "Rendered"
+msgstr "描画"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:132
+msgid "Select a control to see its properties and the code behind it."
+msgstr "コントロールを選択すると、そのプロパティと背後のコードを表示します。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:140
+msgid "custom control"
+msgstr "カスタムコントロール"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:141
+msgid "hidden"
+msgstr "非表示"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:142
+msgid "disabled"
+msgstr "無効"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:147
+msgid "Code behind it"
+msgstr "背後のコード"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:160
+msgid "No event handler in this file."
+msgstr "このファイルにイベントハンドラーはありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:164
+msgid "Position"
+msgstr "位置"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:13
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:119
+#: ../vivify.viewer.core/src/routes/form/DisplayForm.tsx:171
+msgid "Properties"
+msgstr "プロパティ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:23
+msgid "Tables created here, and the code that touches them"
+msgstr "ここで作成されるテーブルと、それに触れるコード"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:25
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:71
+msgid "{count} tables"
+msgstr "{count} テーブル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:43
+msgid "No mapper SQL names this table."
+msgstr "このテーブルを指すマッパー SQL はありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:69
+msgid "Tables this file reads or writes"
+msgstr "このファイルが読み書きするテーブル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DatabaseAccess.tsx:84
+msgid "not created by the DDL"
+msgstr "DDL で作成されていない"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:42
+msgid "Flowchart not found"
+msgstr "フローチャートが見つかりません"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:43
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:68
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:108
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:27
+msgid "This id is not in the catalogue. Open the file again from the tree."
+msgstr "この ID はカタログにありません。ツリーからファイルを開き直してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:61
+msgid "Click a shape to open its line in the source"
+msgstr "図形をクリックすると、その行をソースで開きます"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:66
+msgid "Print the chart on one sheet sized to fit it"
+msgstr "チャートを 1 枚に収まるサイズで印刷します"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:70
+msgid "Print"
+msgstr "印刷"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:77
+msgid "Open in new tab"
+msgstr "新しいタブで開く"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:83
+msgid "Loading flowchart"
+msgstr "フローチャートを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayChart.tsx:85
+msgid "Could not load the flowchart."
+msgstr "フローチャートを読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:67
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:107
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:26
+msgid "File not found"
+msgstr "ファイルが見つかりません"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:80
+msgid "Loading source code"
+msgstr "ソースコードを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayCode.tsx:83
+msgid "Could not load the source code."
+msgstr "ソースコードを読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:42
+msgid "Caller (this file)"
+msgstr "呼び出し元 (このファイル)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:42
+msgid "Caller"
+msgstr "呼び出し元"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:43
+msgid "Callee"
+msgstr "呼び出し先"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:43
+msgid "Callee (this file)"
+msgstr "呼び出し先 (このファイル)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:44
+msgid "Callee file"
+msgstr "呼び出し先ファイル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:44
+msgid "Caller file"
+msgstr "呼び出し元ファイル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:45
+msgid "Confidence"
+msgstr "確度"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:171
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:288
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:46
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:38
+msgid "Line"
+msgstr "行"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:85
+msgid "External libraries: {count} calls —"
+msgstr "外部ライブラリ: {count} 件の呼び出し —"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:118
+msgid "Open function graph"
+msgstr "関数グラフを開く"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:126
+msgid "Loading calls"
+msgstr "呼び出しを読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:132
+msgid "No analysis exists for this file."
+msgstr "このファイルの解析結果はありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:133
+msgid "It is not a source file, or its language is not analysed."
+msgstr "ソースファイルでないか、その言語は解析対象外です。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:140
+msgid "This file has no calls to or from other modules."
+msgstr "このファイルには他モジュールとの呼び出しがありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:145
+msgid "Calls to other modules"
+msgstr "他モジュールへの呼び出し"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayGraph.tsx:147
+msgid "Calls from other modules"
+msgstr "他モジュールからの呼び出し"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/DisplayOverview.tsx:64
+msgid "Loading functions"
+msgstr "関数を読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:23
+msgid "Function graph"
+msgstr "関数グラフ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:30
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:30
+msgid "Form"
+msgstr "フォーム"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/fileScreens.tsx:36
+msgid "Module chart"
+msgstr "モジュールチャート"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:10
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:116
+msgid "Global functions"
+msgstr "グローバル関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/DetailedInfo.tsx:12
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:118
+msgid "Subroutines"
+msgstr "サブルーチン"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:29
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:54
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionLine.tsx:8
+msgid "Module"
+msgstr "モジュール"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:20
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:33
+msgid "Visibility"
+msgstr "可視性"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:21
+msgid "Function name"
+msgstr "関数名"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:22
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:36
+msgid "Parameters"
+msgstr "引数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/FunctionsTable.tsx:23
+msgid "Context"
+msgstr "コンテキスト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:168
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:284
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:35
+msgid "Name"
+msgstr "名前"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:59
+msgid "Graph"
+msgstr "グラフ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/file/overview/SymbolTable.tsx:107
+msgid "{count} functions cannot be reached from any entry point. A missed entry point makes everything under it look unreachable, so also check the entry points under <0>Analysis</0>."
+msgstr "{count} 個の関数は、どのエントリポイントからも到達できません。エントリポイントを 1 つ見落とすと、その配下すべてが到達不能に見えるため、<0>分析</0>のエントリポイントも確認してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/colors.ts:28
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:40
+msgid "Class"
+msgstr "クラス"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:42
+msgid "Component"
+msgstr "コンポーネント"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:47
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:44
+msgid "Function"
+msgstr "関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:107
+msgid "{shortcut} search"
+msgstr "{shortcut} 検索"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:111
+msgid "Loading functions and classes…"
+msgstr "関数とクラスを読み込み中…"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/command/CommandPanel.tsx:112
+msgid "No matching file, function, class or component"
+msgstr "一致するファイル・関数・クラス・コンポーネントがありません"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:53
+msgid "Declarations"
+msgstr "宣言"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:53
+msgid "Functions, methods, constructors and the like"
+msgstr "関数・メソッド・コンストラクターなど"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:54
+msgid "Reachable"
+msgstr "到達可能"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:54
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:95
+msgid "{count} declarations"
+msgstr "{count} 件の宣言"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:59
+msgid "{count} generated accessors counted separately"
+msgstr "生成されたアクセサー {count} 件は別に集計"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:65
+msgid "Entry point kinds"
+msgstr "エントリポイントの種別"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:67
+msgid "Unreachable code is also the shadow of entry points that were not found. Check this breakdown first."
+msgstr "到達不能なコードは、見つからなかったエントリポイントの影でもあります。まずこの内訳を確認してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:85
+msgid "Fewest calls needed to reach a declaration. Maximum {max}."
+msgstr "宣言に到達するのに必要な最小の呼び出し数です。最大 {max}。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:106
+msgid "Unreachable by language"
+msgstr "言語別の到達不能"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:115
+msgid "{cycles} cycles · {recursive} recursive"
+msgstr "{cycles} 循環 · 再帰 {recursive}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:141
+msgid "Declarations no entry point reaches. Everything under a missed entry point looks unreachable, so read this as findings to review, not as deletion candidates. Modules and generated accessors are already excluded."
+msgstr "どのエントリポイントからも到達しない宣言です。見落としたエントリポイントの配下はすべて到達不能に見えるため、削除候補ではなく、確認すべき検出結果として読んでください。モジュールと生成されたアクセサーはすでに除外しています。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:147
+msgid "Filter by name or path"
+msgstr "名前またはパスで絞り込む"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:204
+msgid "There are no mutual-recursion cycles."
+msgstr "相互再帰の循環はありません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:204
+msgid "{count} functions recurse directly."
+msgstr "{count} 個の関数が直接再帰しています。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:209
+msgid "Groups of functions that call one another; the graph draws them with a shared ring colour. The {count} directly recursive functions are not included."
+msgstr "互いに呼び出し合う関数のグループです。グラフでは共通の輪の色で描かれます。直接再帰する {count} 個の関数は含まれません。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:213
+msgid "Cycle {n} · {count} functions"
+msgstr "循環 {n} · {count} 個の関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:243
+msgid "Could not load the symbols."
+msgstr "シンボルを読み込めませんでした。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:267
+msgid "Where frameworks call into the code; reachability is computed from here. The larger the fan-out, the more an entry point pulls in."
+msgstr "フレームワークがコードを呼び込む箇所です。到達可能性はここから計算します。ファンアウトが大きいほど、そのエントリポイントが引き込む範囲は広くなります。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:287
+msgid "Fan-out"
+msgstr "ファンアウト"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:343
+msgid "Summary"
+msgstr "サマリー"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:346
+msgid "Unreachable {count}"
+msgstr "到達不能 {count}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:349
+msgid "Cycles {count}"
+msgstr "循環 {count}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/routes/analysis/Analysis.tsx:352
+msgid "Entry points {count}"
+msgstr "エントリポイント {count}"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:20
+msgid "Exact"
+msgstr "確定"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:20
+msgid "Resolved by the type checker"
+msgstr "型チェッカーが解決"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:21
+msgid "Inferred"
+msgstr "推定"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:21
+msgid "Resolved from the declared type; dynamic dispatch is not followed"
+msgstr "宣言された型から解決。動的ディスパッチは追跡しません"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:22
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:56
+msgid "External"
+msgstr "外部"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:22
+msgid "Outside the source tree"
+msgstr "ソースツリーの外"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:23
+msgid "Polymorphic"
+msgstr "多態"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:23
+msgid "Dispatch through an interface: the call really does reach every implementation"
+msgstr "インターフェイス経由のディスパッチ。呼び出しは実際にすべての実装へ到達します"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:24
+msgid "Unresolved"
+msgstr "未解決"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:24
+msgid "Call found, but the target could not be identified"
+msgstr "呼び出しは見つかりましたが、対象を特定できませんでした"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:29
+msgid "New"
+msgstr "インスタンス生成"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:30
+msgid "Render"
+msgstr "描画"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:31
+msgid "Callback"
+msgstr "コールバック"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:32
+msgid "Import"
+msgstr "インポート"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:48
+msgid "Method"
+msgstr "メソッド"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:49
+msgid "Constructor"
+msgstr "コンストラクター"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:50
+msgid "Getter"
+msgstr "ゲッター"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:51
+msgid "Setter"
+msgstr "セッター"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:52
+msgid "Arrow function"
+msgstr "アロー関数"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:53
+msgid "Initializer"
+msgstr "初期化子"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:55
+msgid "Signature"
+msgstr "シグネチャ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:60
+msgid "HTTP handler"
+msgstr "HTTP ハンドラー"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:61
+msgid "DI container"
+msgstr "DI コンテナー"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:62
+msgid "Lifecycle"
+msgstr "ライフサイクル"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:63
+msgid "Scheduled / event"
+msgstr "スケジュール / イベント"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:64
+msgid "main"
+msgstr "main"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:65
+msgid "App module"
+msgstr "アプリモジュール"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:84
+msgid "Own component"
+msgstr "自前のコンポーネント"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:84
+msgid "Defined in this codebase; can be expanded"
+msgstr "このコードベースで定義されており、展開できます"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:85
+msgid "Library"
+msgstr "ライブラリ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:85
+msgid "From node_modules"
+msgstr "node_modules 由来"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:86
+msgid "HTML element"
+msgstr "HTML 要素"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:86
+msgid "Markup such as div or table"
+msgstr "div や table などのマークアップ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:87
+msgid "Fragment"
+msgstr "フラグメント"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:87
+msgid "<>...</>"
+msgstr "<>...</>"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:96
+msgid "Popup"
+msgstr "ポップアップ"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:97
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:98
+msgid "Screen transition"
+msgstr "画面遷移"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/graphStyle.ts:99
+msgid "Link"
+msgstr "リンク"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:20
+msgid "Transaction (t_)"
+msgstr "トランザクション (t_)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:21
+msgid "Master (m_)"
+msgstr "マスター (m_)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:22
+msgid "View (v_)"
+msgstr "ビュー (v_)"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:35
+msgid "Extends the key"
+msgstr "キーを拡張"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:37
+msgid "The source's primary key begins with the target's whole primary key - a detail table under its parent"
+msgstr "参照元の主キーが、参照先の主キー全体で始まっています。親に属する明細テーブルです"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:40
+msgid "References"
+msgstr "参照"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:42
+msgid "The source carries every column of the target's primary key without it being part of its own"
+msgstr "参照元が、自身の主キーの一部としてではなく、参照先の主キーの全列を保持しています"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:48
+msgid "Strong"
+msgstr "強"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:50
+msgid "A key of two or more columns matched"
+msgstr "2 列以上のキーが一致"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:53
+msgid "Weak"
+msgstr "弱"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/lib/schemaStyle.ts:55
+msgid "Only a single column matched, so the match may be a coincidence of naming"
+msgstr "一致したのは 1 列のみで、名前がたまたま一致しただけの可能性があります"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/data/remote.ts:26
+#: ../vivify.viewer.core/src/data/source.ts:43
+#: ../vivify.viewer.core/src/data/source.ts:71
+msgid "Could not fetch {url} ({status})"
+msgstr "{url} を取得できませんでした ({status})"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/Status.tsx:10
+#: ../vivify.viewer.core/src/components/Status.tsx:45
+msgid "Loading"
+msgstr "読み込み中"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/ZoomControls.tsx:17
+msgid "Zoom in"
+msgstr "拡大"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/ZoomControls.tsx:20
+msgid "Zoom out"
+msgstr "縮小"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/components/local/ZoomControls.tsx:23
+msgid "Reset zoom"
+msgstr "ズームをリセット"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:44
+msgid "Enter the password to open the viewer."
+msgstr "ビューアーを開くにはパスワードを入力してください。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:49
+msgid "Password"
+msgstr "パスワード"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:65
+msgid "Wrong password."
+msgstr "パスワードが違います。"
+
+#. js-lingui-explicit-id
+#: ../vivify.viewer.core/src/auth/Login.tsx:71
+msgid "Sign in"
+msgstr "サインイン"
